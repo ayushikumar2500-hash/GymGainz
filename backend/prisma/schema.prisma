@@ -1,0 +1,25 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Split {
+  id        Int        @id @default(autoincrement())
+  name      String
+  exercises Exercise[]
+}
+
+model Exercise {
+  id      Int    @id @default(autoincrement())
+  name    String
+  sets    Int
+  reps    Int
+  weight  Float
+  split   Split  @relation(fields: [splitId], references: [id])
+  splitId Int
+  comment String? // Optional comment field
+}

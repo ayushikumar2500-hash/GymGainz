@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@prisma/client": "^6.16.3",
+    "@types/mongoose": "^5.11.97",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "prisma": "^6.16.3"
+  }
+}
